@@ -33,6 +33,8 @@ Sources, scripts and the engine live in the private never-explained-studio repo.
 | `v/never-explained-file-014-flight-19-silent.mp4` | FILE 014 · Flight 19 (silent cut, not posted) | 79 s |
 | `v/never-explained-file-020-antikythera-mechanism.mp4` | FILE 020 · The Antikythera Mechanism (narrated) | 123 s |
 | `v/never-explained-file-021-db-cooper.mp4` | FILE 021 · D. B. Cooper (narrated; first autonomous file) | 119 s |
+| `v/never-explained-file-022-oak-island.mp4` | FILE 022 · Oak Island (narrated v3) | 130 s |
+| `v/never-explained-file-023-roswell-bodies.mp4` | FILE 023 · Roswell: The Bodies (narrated; Roswell part 2) | 118 s |
 | `v/never-explained-file-024-amber-room.mp4` | FILE 024 · The Amber Room (narrated; first Google score) | 112 s |
 | `v/never-explained-file-020-antikythera-mechanism-silent.mp4` | FILE 020 · The Antikythera Mechanism (silent cut, not posted) | 94 s |
 | `v/never-explained-file-016-voynich-manuscript.mp4` | FILE 016 · The Voynich Manuscript | 86 s |
