@@ -36,6 +36,7 @@ Sources, scripts and the engine live in the private never-explained-studio repo.
 | `v/never-explained-file-022-oak-island.mp4` | FILE 022 · Oak Island (narrated v3) | 130 s |
 | `v/never-explained-file-023-roswell-bodies.mp4` | FILE 023 · Roswell: The Bodies (narrated; Roswell part 2) | 118 s |
 | `v/never-explained-file-024-amber-room.mp4` | FILE 024 · The Amber Room (narrated; first Google score) | 112 s |
+| `v/never-explained-file-025-tutankhamun-curse.mp4` | FILE 025 · The Curse of Tutankhamun (narrated) | 121 s |
 | `v/never-explained-file-020-antikythera-mechanism-silent.mp4` | FILE 020 · The Antikythera Mechanism (silent cut, not posted) | 94 s |
 | `v/never-explained-file-016-voynich-manuscript.mp4` | FILE 016 · The Voynich Manuscript | 86 s |
 | `v/never-explained-file-018-rendlesham-forest.mp4` | FILE 018 · Rendlesham Forest (narrated) | 123 s |
