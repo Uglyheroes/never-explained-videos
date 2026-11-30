@@ -25,7 +25,8 @@ Sources, scripts and the engine live in the private never-explained-studio repo.
 | `v/never-explained-file-010-operation-highjump-silent.mp4` | FILE 010 · Operation Highjump (silent cut, not posted) | 92 s |
 | `v/never-explained-file-011-mary-celeste.mp4` | FILE 011 · The Mary Celeste (narrated) | 116 s |
 | `v/never-explained-file-011-mary-celeste-silent.mp4` | FILE 011 · The Mary Celeste (silent cut, not posted) | 78 s |
-| `v/never-explained-file-012-wow-signal.mp4` | FILE 012 · The Wow! Signal (narrated) | 129 s |
+| `v/never-explained-file-012-wow-signal.mp4` | FILE 012 · The Wow! Signal (narrated, cover opening: test Nov 30) | 129 s |
+| `v/never-explained-file-012-wow-signal-original.mp4` | FILE 012 · The Wow! Signal (narrated, approved Nov 24, before the cover opening; backup) | 129 s |
 | `v/never-explained-file-012-wow-signal-silent.mp4` | FILE 012 · The Wow! Signal (silent cut, not posted) | 80 s |
 | `v/never-explained-file-013-flying-dutchman.mp4` | FILE 013 · The Flying Dutchman (narrated) | 121 s |
 | `v/never-explained-file-013-flying-dutchman-silent.mp4` | FILE 013 · The Flying Dutchman (silent cut, not posted) | 81 s |
